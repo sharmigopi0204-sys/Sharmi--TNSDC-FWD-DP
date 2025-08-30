@@ -1,0 +1,129 @@
+/* General Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  background: #f8f9fa;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+header {
+
+  background: #2c3e50;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 20px 10px;
+
+}
+
+header h1 {
+
+  font-size: 2.2rem;
+
+}
+
+header p {
+
+  margin-top: 10px;
+
+  font-size: 0.95rem;
+
+}
+
+section {
+
+  padding: 25px 10%;
+
+}
+
+h2 {
+
+  color: #2c3e50;
+
+  margin-bottom: 15px;
+
+  border-bottom: 2px solid #ccc;
+
+  display: inline-block;
+
+  padding-bottom: 5px;
+
+}
+
+.card {
+
+  background: white;
+
+  padding: 15px;
+
+  margin: 12px 0;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+}
+
+ul {
+
+  list-style: square inside;
+
+  margin-left: 10px;
+
+}
+
+footer {
+
+  background: #2c3e50;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px;
+
+  margin-top: 30px;
+
+}
+
+footer button {
+
+  margin-top: 10px;
+
+  padding: 8px 15px;
+
+  border: none;
+
+  background: #3498db;
+
+  color: white;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+footer button:hover {
+
+  background: #2980b9;
+
+}
